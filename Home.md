@@ -1,2 +1,2 @@
-* [User Guide](User-Guide.md)
-* [Developer Guide](Developer-Guide.md)
+* [User Guide](User-Guide)
+* [Developer Guide](Developer-Guide)
