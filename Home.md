@@ -1,5 +1,5 @@
 #### User Guide
- * Introduction
+ * [[Introduction]]
  * Installation
 
 #### Developer Guide
