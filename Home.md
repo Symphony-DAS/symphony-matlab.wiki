@@ -1,7 +1,7 @@
 #### User Guide
- * [[Introduction]]
- * Installation
+ * [Introduction](User Guide Introduction)
+ * [[Installation]]
 
 #### Developer Guide
- * Introduction
- * Architecture
+ * [Introduction](Developer Guide Introduction)
+ * [[Architecture]]
