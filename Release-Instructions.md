@@ -35,7 +35,7 @@ Symphony does not currently have an automated release system. Therefore release 
   1. Open Symphony.prj in the MATLAB
   1. Click "Refresh dependencies"
   1. Close the project
-  1. Edit `symphonyui.app.App` and make sure the version matches the next release version number (*this should be the same number used while building the core*)
+  1. Edit `symphonyui.app.App` and make sure the version matches the next release version number (*this should generally be the same number used while building the core*)
   1. Package the app by running: `package`
 
 The releasable app (Symphony.mlappinstall) is now under the target directory.
