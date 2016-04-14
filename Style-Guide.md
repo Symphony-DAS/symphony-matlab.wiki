@@ -8,7 +8,7 @@ Maintaining a consistent coding conventions helps keep the Symphony code base re
 - Class names are UpperCamelCase
 
 ```matlab
-classdef FigureHandler
+classdef MyAwesomeClass
 ```
 
 - Property names are lowerCamelCase
@@ -16,7 +16,6 @@ classdef FigureHandler
 ```matlab
 properties
     figureHandle
-    log
     settings
 end
 ```
@@ -32,8 +31,6 @@ function loadSettings(obj)
 ```matlab
 events
     SelectedParent
-    Add
-    Cancel
 end
 ```
 
@@ -52,22 +49,18 @@ end
 - Separate blocks (properties, events, functions, etc.) with a single blank line
 
 ```matlab
-properties (Access = protected)
-    figureHandlerManager
+properties
+    someProperty
 end
 
 methods
-
-    function obj = Protocol()
-        obj.figureHandlerManager = symphonyui.core.FigureHandlerManager();
-    end
 
     function delete(obj)
         obj.close();
     end
 
     function close(obj)
-        obj.closeFigures();
+        obj.someProperty = [];
     end
 
 end
