@@ -3,7 +3,7 @@
 Symphony persists data in the [HDF5 file format](https://www.hdfgroup.org/HDF5/). This page details how a Symphony data file is organized.
 
 ## Overview
-The figure below shows the basic structure of a Symphony data file. Each entity in a Symphony data file is represented as an HDF5 group. Each file comprises a single experiment entity, which is the only top level group.
+The figure below shows the basic structure of a Symphony data file. Each entity is represented as an HDF5 group. Each file comprises a single experiment entity, which is the only top level group.
 
 ![overview](images/hdf5/overview.png)
 
