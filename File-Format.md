@@ -2,10 +2,13 @@
 
 Symphony persists data in the [HDF5 file format](https://www.hdfgroup.org/HDF5/).
 
-## File Organization
+## Overview
 ![overview](images/hdf5_overview.png)
 
-## Entities
+## Details
+
+### File
+![file](images/hdf5_file.png)
 
 ### Experiment
 ![experiment](images/hdf5_experiment.png)

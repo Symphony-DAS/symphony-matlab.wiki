@@ -1,6 +1,6 @@
 ## Introduction
 
-Maintaining a consistent coding conventions helps keep the Symphony codebase readable and maintainable. This style guide has been created to guide the creation of code in the project.
+Maintaining a consistent coding conventions helps keep the Symphony codebase readable and maintainable. This style guide has been created to guide writing code for the project.
 
 ## Guide
 
@@ -40,7 +40,6 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
 
 ### Whitespace
 - Use 4 spaces instead of tabs (*MATLAB editors default*)
-
 - Separate blocks (properties, events, functions, etc.) with a single blank line
   ```matlab
   properties
@@ -93,9 +92,7 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
 - In general, add a space after commas. Vector/cell indices and anonymous function inputs are possible exceptions.
 
 ### Ordering
-
 - Group methods by task (not alphabetically or randomly)
-
 - Classes generally follow this block order:
   1. Events blocks
   1. Properties blocks
@@ -104,6 +101,5 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
   1. Private functions
 
 ### Miscellaneous
-
 - Avoid lines over 120 columns (set right-hand text limit to 120 columns in MATLAB preferences)
 - Read [The Elements of MATLAB Style](http://www.cambridge.org/us/academic/subjects/computer-science/scientific-computing-scientific-software/elements-matlab-style)
