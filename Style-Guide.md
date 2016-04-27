@@ -1,16 +1,16 @@
-## Introduction
-
 Maintaining a consistent coding conventions helps keep the Symphony codebase readable and maintainable. This style guide has been created to guide writing code for the project.
 
-## Guide
+## Guidelines
 
 ### Naming convention
 - Class names are UpperCamelCase
+
   ```matlab
   classdef MyAwesomeClass
   ```
 
 - Property names are lowerCamelCase
+
   ```matlab
   properties
       figureHandle
@@ -19,11 +19,13 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
   ```
 
 - Function/method names are lowerCamelCase
+
   ```matlab
   function loadSettings(obj)
   ```
 
 - Event names are UpperCamelCase
+
   ```matlab
   events
       SelectedParent
@@ -31,6 +33,7 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
   ```
 
 - Local variables are lowerCamelCase
+
   ```matlab
   function v = getProperty(obj, name)
       descriptor = obj.getPropertyDescriptor(name);
@@ -41,6 +44,7 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
 ### Whitespace
 - Use 4 spaces instead of tabs (*MATLAB editors default*)
 - Separate blocks (properties, events, functions, etc.) with a single blank line
+
   ```matlab
   properties
       someProperty
@@ -60,6 +64,7 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
   ```
 
 - Function/method declarations have no space between variables and surrounding brackets/parenthesis and no brackets unless required for multiple outputs
+
   ```matlab
   function myFunction()
 
@@ -69,6 +74,7 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
   ```
 
 - Function/method calls match the spacing format of function declarations
+
   ```matlab
   myFunction()
 
@@ -78,11 +84,13 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
   ```
 
 - Anonymous functions may have no space between input arguments
+
   ```matlab
   @(in1,in2)in1 + in2;
   ```
 
 - Attributes have one space between keyword and attribute specification
+
   ```matlab
   properties (Constant, Abstract)
 
