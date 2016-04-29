@@ -1,0 +1,5 @@
+- [Getting Started](Getting-Started)
+  - [Symphony Product Description](Symphony-Product-Description)
+  - [System Requirements](System-Requirements)
+  - [Supported Hardware](Supported-Hardware)
+  - [App Basics](App-Basics)
