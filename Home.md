@@ -1,6 +1,6 @@
 <!-- title: Symphony -->
 
-Symphony is a MATLAB-based data acquisition system for electrophysiologists. It provides a framework for writing high-level acquisition routines and an interface to conduct well-documented experiments.
+Symphony is a MATLAB-based data acquisition system for electrophysiologists. It provides a framework for writing acquisition routines and a user interface to conduct experiments.
 
 ### [Getting Started](Getting-Started)  
 Learn the basics of Symphony
