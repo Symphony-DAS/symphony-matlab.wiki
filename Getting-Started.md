@@ -8,4 +8,5 @@
 ## Tutorials
 <ul class="list-unstyled">
 <li><a href="App-Basics">App Basics</a></li>
+<li><a href="Conduct-an-Experiment">Conduct an Experiment</a></li>
 </ul>

@@ -4,3 +4,4 @@
   - [Supported Hardware](Supported-Hardware)
   - [Installation](Installation)
   - [App Basics](App-Basics)
+  - [Conduct an Experiment](Conduct-an-Experiment)
