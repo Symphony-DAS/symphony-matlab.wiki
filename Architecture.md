@@ -8,7 +8,7 @@ Symphony uses a layered architecture that helps to separate concerns and provide
 The presentation layer contains components that display the user interface and manage user interaction. This layer makes extensive use of the [model-view-presenter pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter) (with [passive views](http://martinfowler.com/eaaDev/PassiveScreen.html)) to improve separation of concerns in presentation logic.
 
 ### Application
-The application layer contains components that implement workflow (use case) logic. This layer exposes a series of services that act as an API for the system. The presentation layer makes use of these services to fulfill user requests. Services generally just coordinate domain objects to do actual work.
+The application layer contains components that implement workflow (use case) logic. This layer exposes a series of services that act as an API for the system. The presentation layer makes use of these services to fulfill user requests. Services are generally lightweight and simply coordinate domain objects to do actual work.
 
 ### Domain
 The domain layer contains components that implement business logic. In Symphony, many domain layer components are simply thin wrappers over core framework components.
