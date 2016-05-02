@@ -2,4 +2,5 @@
   - [Symphony Product Description](Symphony-Product-Description)
   - [System Requirements](System-Requirements)
   - [Supported Hardware](Supported-Hardware)
+  - [Installation](Installation)
   - [App Basics](App-Basics)
