@@ -1,1 +1,7 @@
-Symphony is packaged as a [MATLAB app](http://www.mathworks.com/discovery/matlab-apps.html) which makes installation easy.
+### Step 1: Download the Installer
+Download the app installer (.mlappinstall) from the [Symphony releases page](https://github.com/Symphony-DAS/symphony-matlab2/releases).
+
+### Step 2: Install App in MATLAB
+Double-click the downloaded app installer. MATLAB will open and you will be prompted to install the app into your Apps tab.
+
+![installation](images/installation.png)
