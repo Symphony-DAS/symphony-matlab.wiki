@@ -1,3 +1,5 @@
+<!-- description: Learn the basics of Symphony -->
+
 <ul class="list-unstyled">
 <li><a href="Symphony-Product-Description">Symphony Product Description</a></li>
 <li><a href="System-Requirements">System Requirements</a></li>
