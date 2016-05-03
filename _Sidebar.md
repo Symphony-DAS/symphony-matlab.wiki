@@ -5,6 +5,7 @@
   - [Installation](Installation)
   - [App Basics](App-Basics)
   - [Conduct an Experiment](Conduct-an-Experiment)
+  - [Create a Package](Create-a-Package)
 - [Symphony Development](Symphony-Development)
   - [Architecture](Architecture)
   - [File Format](File-Format)

@@ -9,4 +9,5 @@
 <ul class="list-unstyled">
 <li><a href="App-Basics">App Basics</a></li>
 <li><a href="Conduct-an-Experiment">Conduct an Experiment</a></li>
+<li><a href="Create-a-Package">Create a Package</a></li>
 </ul>
