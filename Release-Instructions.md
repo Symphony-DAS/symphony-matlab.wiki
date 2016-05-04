@@ -25,12 +25,12 @@ Symphony does not currently have an automated release system. These release inst
 
 ### Build the app package
 1. Pull the latest symphony-matlab2 repository changes and ensure everything is up-to-date by running: `git pull; git submodule foreach --recursive "(git checkout master; git pull)"; git status`
-1. Open MATLAB 2016a
+1. Open MATLAB
 1. Change directory to the root symphony-matlab2 directory
 1. Generate the documentation from the wiki by running: `site`
 1. Replace src/main/resources/docs with target/site
 1. Add the lib and src directory and their child directories to the MATLAB path
-1. Open Symphony.prj in the MATLAB
+1. Open Symphony.prj
 1. Click "Refresh dependencies"
 1. Close the project
 1. Edit `symphonyui.app.App` and make sure the version matches the next release version number (*this should generally be the same number used while building the core*)

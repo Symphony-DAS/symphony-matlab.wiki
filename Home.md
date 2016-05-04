@@ -12,11 +12,11 @@ Set up connected devices
 ### [Protocols](Protocols)  
 Create acquisition routines
 
-### [Entity Descriptions](Entity-Descriptions)
+### [Entity Descriptions](Entity-Descriptions)  
 Define the metadata and structure of experiments
 
-### [Modules](Modules)
+### [Modules](Modules)  
 Extend Symphony with custom GUIs
 
-### [Symphony Development](Symphony-Development)
+### [Symphony Development](Symphony-Development)  
 Information for Symphony developers
