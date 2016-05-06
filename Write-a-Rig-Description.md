@@ -1,4 +1,4 @@
-A `RigDescription` describes the devices in an electrophysiology setup. In a typical setup, each amplifier channel, stimulation device (LED, valve, etc.) and monitoring device (temperature controller, light meter, etc.) is represented by a distinct device in a `RigDescription`.
+A `RigDescription` describes the devices in an electrophysiology setup. In a typical physiology setup, each amplifier channel, any stimulation or monitoring devices, such as an LED, valve, temperature controller, light meter, etc., would be represented by a distinct device within a `RigDescription`.
 
 This example shows how to create a `RigDescription`.
 
@@ -8,7 +8,9 @@ This example shows how to create a `RigDescription`.
 - [Step 4: Bind devices](#step-4-bind-devices)
 
 ### Step 1: Create a class
-Navigate to your personal Symphony [package](Create-a-Package) in MATLAB's **Current Folder** pane. Right-click on the "+rigs" directory, and select **New File > Class**.
+A `RigDescription` is simply a MATLAB class that [subclasses](http://www.mathworks.com/help/matlab/matlab_oop/creating-subclasses--syntax-and-techniques.html) from `symphonyui.core.descriptions.RigDescription`.
+
+Create a new class in your personal Symphony [package](Create-a-Package) by navigating to the package in MATLAB's **Current Folder**, right-clicking on the "+rigs" directory, and selecting **New File > Class**.
 
 ![new class](images/write-a-rig-description/new-class.png)
 
@@ -28,7 +30,7 @@ classdef Demo
 end
 ```
 
-Remove the comments and properties block and edit the classdef line to [subclass](http://www.mathworks.com/help/matlab/matlab_oop/creating-subclasses--syntax-and-techniques.html) from the `symphonyui.core.descriptions.RigDescription` class.
+Remove the comments and properties block and edit the classdef line to subclass from the `symphonyui.core.descriptions.RigDescription` class.
 
 ```matlab
 classdef Demo < symphonyui.core.descriptions.RigDescription
@@ -127,3 +129,105 @@ end
 You now have a `RigDescription` with a simulated Heka DAQ interface and two devices.
 
 ### Step 4: Bind devices
+Now you must describe how your `Devices` are wired to the DAQ by binding them to `DaqStreams`. A `DaqStream` represents a hardware channel of a DAQ interface.
+
+Bind the Amp `Device` to analog output channel 0 by retrieving the analog output channel 0 `DaqStream` from the `DaqController` and passing it as a parameter to the `bindStream()` method of the `Device`.
+
+```matlab
+function obj = Demo()
+    import symphonyui.builtin.daqs.*;
+    import symphonyui.builtin.devices.*;
+
+    daq = HekaSimulationDaqController();
+    obj.daqController = daq;
+
+    % Add a MultiClamp device with name = Amp, channel = 1
+    amp = MultiClampDevice('Amp1', 1);
+    obj.addDevice(amp);
+
+    % Add a LED device with name = Green LED, units = volts
+    green = UnitConvertingDevice('Green LED', 'V');
+    obj.addDevice(green);
+
+    % Bind devices
+    amp.bindStream(daq.getStream('ANALOG_OUT.0'));
+end
+```
+
+Do the same to additionally bind the Amp `Device` to analog input channel 0 and the Green LED `Device` to analog output channel 1.
+
+```matlab
+function obj = Demo()
+    import symphonyui.builtin.daqs.*;
+    import symphonyui.builtin.devices.*;
+
+    daq = HekaSimulationDaqController();
+    obj.daqController = daq;
+
+    % Add a MultiClamp device with name = Amp, channel = 1
+    amp = MultiClampDevice('Amp1', 1);
+    obj.addDevice(amp);
+
+    % Add a LED device with name = Green LED, units = volts
+    green = UnitConvertingDevice('Green LED', 'V');
+    obj.addDevice(green);
+
+    % Bind devices
+    amp.bindStream(daq.getStream('ANALOG_OUT.0'));
+    amp.bindStream(daq.getStream('ANALOG_IN.0'));
+
+    green.bindStream(daq.getStream('ANALOG_OUT.1'));
+end
+```
+
+As a matter of convenience you can also bind devices on the same line you instantiate them. The code block below is functionally equivalent to the one above.
+
+```matlab
+function obj = Demo()
+    import symphonyui.builtin.daqs.*;
+    import symphonyui.builtin.devices.*;
+
+    daq = HekaSimulationDaqController();
+    obj.daqController = daq;
+
+    % Add a MultiClamp device with name = Amp, channel = 1
+    amp = MultiClampDevice('Amp1', 1).bindStream(daq.getStream('ANALOG_OUT.0')).bindStream(daq.getStream('ANALOG_IN.0'));
+    obj.addDevice(amp);
+
+    % Add a LED device with name = Green LED, units = volts
+    green = UnitConvertingDevice('Green LED', 'V').bindStream(daq.getStream('ANALOG_OUT.1'));
+    obj.addDevice(green);
+end
+```
+
+The `RigDescription` is now complete.
+
+```matlab
+classdef Demo < symphonyui.core.descriptions.RigDescription
+
+    methods
+
+        function obj = Demo()
+            import symphonyui.builtin.daqs.*;
+            import symphonyui.builtin.devices.*;
+
+            daq = HekaSimulationDaqController();
+            obj.daqController = daq;
+
+            % Add a MultiClamp device with name = Amp, channel = 1
+            amp = MultiClampDevice('Amp1', 1).bindStream(daq.getStream('ANALOG_OUT.0')).bindStream(daq.getStream('ANALOG_IN.0'));
+            obj.addDevice(amp);
+
+            % Add a LED device with name = Green LED, units = volts
+            green = UnitConvertingDevice('Green LED', 'V').bindStream(daq.getStream('ANALOG_OUT.1'));
+            obj.addDevice(green);
+        end
+
+    end
+
+end
+```
+
+If your personal package is in the Symphony path you should now be able to initialize the "Demo" `RigDescription` when starting Symphony.
+
+![initialize rig](images/write-a-rig-description/initialize-rig.png)
