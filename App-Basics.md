@@ -1,12 +1,12 @@
 When you start Symphony, you are prompted to initialize a rig.
 
-![initialize rig](images/basics/initialize rig.png)
+![initialize rig](images/app-basics/initialize-rig.png)
 
 Rigs, or more accurately `RigDescriptions`, describe the devices in your electrophysiology setup. Symphony comes with a few example `RigDescriptions`. Everyone can initialize the Empty description. The other example descriptions require specific hardware. Descriptions are covered in more detail later.
 
 After initializing a rig, the main Symphony window appears.
 
-![main window](images/basics/main window.png)
+![main window](images/app-basics/main-window.png)
 
 The main window includes:
 - **Protocol Selector** - Select the current `Protocol`.
@@ -20,7 +20,7 @@ To use Symphony, you select a `Protocol` in the protocol selector drop-down, edi
 
 For example, select the Pulse protocol and change its "Pre time" and "Tail time" properties to 100.
 
-![pulse protocol](images/basics/pulse protocol.png)
+![pulse protocol](images/app-basics/pulse-protocol.png)
 
 Pressing the **View Only** button at the bottom of the window will now run this `Protocol` and show the individual and mean response of presenting 5 rectangular pulse stimuli through the amplifier.
 

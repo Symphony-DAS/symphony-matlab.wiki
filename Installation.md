@@ -4,4 +4,4 @@ Download the app installer (.mlappinstall) from the [Symphony releases page](htt
 ### Step 2: Install the app into MATLAB
 Double-click the downloaded app installer. MATLAB will open and you will be prompted to install the app.
 
-![installation](images/installation.png)
+![installation](images/installation/installation.png)

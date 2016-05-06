@@ -1,38 +1,38 @@
 Symphony persists data in the [HDF5 file format](https://www.hdfgroup.org/HDF5/). The figure below shows the basic structure of a Symphony data file. Each entity is represented as an HDF5 group. Each file comprises a single experiment entity, which is the only top level group.
 
-![overview](images/hdf5/overview.png)
+![overview](images/file-format/overview.png)
 
 ## Details
 
 ### File
-![file](images/hdf5/file.png)
+![file](images/file-format/file.png)
 
 ### Experiment
-![experiment](images/hdf5/experiment.png)
+![experiment](images/file-format/experiment.png)
 
 ### Device
-![device](images/hdf5/device.png)
+![device](images/file-format/device.png)
 
 ### Source
-![source](images/hdf5/source.png)
+![source](images/file-format/source.png)
 
 ### Epoch Group
-![epoch group](images/hdf5/epoch group.png)
+![epoch group](images/file-format/epoch-group.png)
 
 ### Epoch Block
-![epoch block](images/hdf5/epoch block.png)
+![epoch block](images/file-format/epoch-block.png)
 
 ### Epoch
-![epoch](images/hdf5/epoch.png)
+![epoch](images/file-format/epoch.png)
 
 ### Background
-![background](images/hdf5/background.png)
+![background](images/file-format/background.png)
 
 ### Response
-![background](images/hdf5/response.png)
+![background](images/file-format/response.png)
 
 ### Stimulus
-![background](images/hdf5/stimulus.png)
+![background](images/file-format/stimulus.png)
 
 ### Resource
-![resource](images/hdf5/resource.png)
+![resource](images/file-format/resource.png)

@@ -39,7 +39,7 @@ mypackage/                      % Directory containing your package
 
 You should now have a package with no content.
 
-![structure](images/package/structure.png)
+![structure](images/create-a-package/structure.png)
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
 <b>Note:</b> If you share a domain name with a number of users, for instance in a lab settings where multiple lab members are using Symphony, you may want to consider adding an additional level in your directory structure to distinguish between users. For example, a user named "Bob" may store all his files in a package named edu.washington.riekelab.bob.\*, while a user named "Jill" may store all her files in a package named edu.washigton.riekelab.jill.\*.
@@ -52,7 +52,7 @@ To add your package to the search path, start Symphony and select **Configure > 
 
 When the **Options** window opens, select **Search Path** from the left-hand list.
 
-![options](images/package/options.png)
+![options](images/create-a-package/options.png)
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
 <b>Note:</b> The search path currently contains the Symphony examples directory. You may remove this directory or keep it until you start building out your own content.
@@ -60,7 +60,7 @@ When the **Options** window opens, select **Search Path** from the left-hand lis
 
 Select **Add** and navigate to the directory containing your package.
 
-![root](images/package/root directory.png)
+![root](images/create-a-package/root-directory.png)
 
 Choose the directory containing your package and select **Select Folder**.
 
@@ -70,6 +70,6 @@ Choose the directory containing your package and select **Select Folder**.
 
 You will now see the directory listing in your Symphony path.
 
-![path](images/package/path.png)
+![path](images/create-a-package/path.png)
 
 Click **Save**. When Symphony starts it will now search your package for content.
