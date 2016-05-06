@@ -1,6 +1,6 @@
 <!-- description: Set up connected devices -->
 
-A `RigDescription` describes the devices in an electrophysiology setup and how they are wired to the data acquisition board.
+A `RigDescription` describes the devices in an electrophysiology setup.
 
 ## Tutorials
 <ul class="list-unstyled">
