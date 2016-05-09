@@ -1,6 +1,4 @@
-A `RigDescription` describes the devices in an electrophysiology setup. In a typical physiology setup, each amplifier channel, any stimulation or monitoring devices, such as an LED, valve, temperature controller, light meter, etc., would be represented by a distinct device within a `RigDescription`.
-
-This example shows how to create a `RigDescription`.
+This example shows how to write a `RigDescription`.
 
 - [Step 1: Create a class](#step-1-create-a-class)
 - [Step 2: Set the DAQ controller](#step-2-set-the-daq-controller)
@@ -117,7 +115,7 @@ function obj = Demo()
     obj.daqController = daq;
 
     % Add a MultiClamp device with name = Amp, channel = 1
-    amp = MultiClampDevice('Amp1', 1);
+    amp = MultiClampDevice('Amp', 1);
     obj.addDevice(amp);
 
     % Add a LED device with name = Green LED, units = volts
@@ -142,7 +140,7 @@ function obj = Demo()
     obj.daqController = daq;
 
     % Add a MultiClamp device with name = Amp, channel = 1
-    amp = MultiClampDevice('Amp1', 1);
+    amp = MultiClampDevice('Amp', 1);
     obj.addDevice(amp);
 
     % Add a LED device with name = Green LED, units = volts
@@ -165,7 +163,7 @@ function obj = Demo()
     obj.daqController = daq;
 
     % Add a MultiClamp device with name = Amp, channel = 1
-    amp = MultiClampDevice('Amp1', 1);
+    amp = MultiClampDevice('Amp', 1);
     obj.addDevice(amp);
 
     % Add a LED device with name = Green LED, units = volts
@@ -191,7 +189,7 @@ function obj = Demo()
     obj.daqController = daq;
 
     % Add a MultiClamp device with name = Amp, channel = 1
-    amp = MultiClampDevice('Amp1', 1).bindStream(daq.getStream('ANALOG_OUT.0')).bindStream(daq.getStream('ANALOG_IN.0'));
+    amp = MultiClampDevice('Amp', 1).bindStream(daq.getStream('ANALOG_OUT.0')).bindStream(daq.getStream('ANALOG_IN.0'));
     obj.addDevice(amp);
 
     % Add a LED device with name = Green LED, units = volts
@@ -215,7 +213,7 @@ classdef Demo < symphonyui.core.descriptions.RigDescription
             obj.daqController = daq;
 
             % Add a MultiClamp device with name = Amp, channel = 1
-            amp = MultiClampDevice('Amp1', 1).bindStream(daq.getStream('ANALOG_OUT.0')).bindStream(daq.getStream('ANALOG_IN.0'));
+            amp = MultiClampDevice('Amp', 1).bindStream(daq.getStream('ANALOG_OUT.0')).bindStream(daq.getStream('ANALOG_IN.0'));
             obj.addDevice(amp);
 
             % Add a LED device with name = Green LED, units = volts
