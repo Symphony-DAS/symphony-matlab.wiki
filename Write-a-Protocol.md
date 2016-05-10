@@ -2,7 +2,9 @@ This example shows how to write a `Protocol`.
 
 - [Step 1: Create a class](#step-1-create-a-class)
 - [Step 2: Add properties](#step-2-add-properties)
-- [Step 3: Override methods](#step-3-override-methods)
+- [Step 3: Override prepareEpoch](#step-3-override-prepareepoch)
+- [Step 4: Override shouldContinuePreparingEpochs](#step-4-override-shouldcontinuepreparingepochs)
+- [Step 5: Override shouldContinueRun](#step-5-override-shouldContinueRun)
 
 ### Step 1: Create a class
 A `Protocol` is simply a MATLAB class that [subclasses](http://www.mathworks.com/help/matlab/matlab_oop/creating-subclasses--syntax-and-techniques.html) from `symphonyui.core.Protocol`.
@@ -76,7 +78,7 @@ classdef Demo < symphonyui.core.Protocol
         preTime = 50                    % Pulse leading duration (ms)
         stimTime = 500                  % Pulse duration (ms)
         tailTime = 50                   % Pulse trailing duration (ms)
-        pulseAmplitude = 100            % Pulse amplitude (mV or pA)
+        pulseAmplitude = 100            % Pulse amplitude (mV)
         numberOfAverages = 5            % Number of epochs
     end
 
@@ -94,7 +96,7 @@ You now have a `Protocol` with user-configurable properties.
 <b>Note:</b> All <code>Protocols</code> inherit a "sampleRate" property.
 </td></tr></tbody></table>
 
-### Step 3: Override methods
+### Step 3: Override prepareEpoch
 The behavior of a `Protocol` is defined by [overriding methods](http://www.mathworks.com/help/matlab/matlab_oop/modifying-superclass-methods-and-properties.html) of the `symphonyui.core.Protocol` superclass. The methods include (not a complete list):
 
 - `prepareRun(obj)` - Override to do setup before any epochs have been run.
@@ -104,7 +106,7 @@ The behavior of a `Protocol` is defined by [overriding methods](http://www.mathw
 - `shouldContinueRun(obj)` - Override to indicate if the `Protocol` should continue running.
 - `completeRun(obj)` - Override to perform any clean up, post-analysis, etc. after all epochs have been run.
 
-Override the `prepareEpoch(obj, epoch)` method in the "Demo" `Protocol` so you can add a stimulus and response to each epoch.
+Override the `prepareEpoch()` method in the "Demo" `Protocol` so you can add a stimulus and response to each epoch.
 
 ```matlab
 classdef Demo < symphonyui.core.Protocol
@@ -114,7 +116,7 @@ classdef Demo < symphonyui.core.Protocol
         preTime = 50                    % Pulse leading duration (ms)
         stimTime = 500                  % Pulse duration (ms)
         tailTime = 50                   % Pulse trailing duration (ms)
-        pulseAmplitude = 100            % Pulse amplitude (mV or pA)
+        pulseAmplitude = 100            % Pulse amplitude (mV)
         numberOfAverages = 5            % Number of epochs
     end
 
@@ -128,3 +130,142 @@ classdef Demo < symphonyui.core.Protocol
 
 end
 ```
+
+Whenever you override a `Protocol` method you always want to [call the superclass](http://www.mathworks.com/help/matlab/matlab_oop/calling-superclass-methods-on-subclass-objects.html) first so it can perform default behavior. Add a call to the superclass method in the "Demo" `prepareEpoch()` method.
+
+```matlab
+function prepareEpoch(obj, epoch)
+    prepareEpoch@symphonyui.core.Protocol(obj, epoch);
+
+end
+```
+
+Add a pulse stimulus to the amplifier in each epoch by using a [`PulseGenerator`](Standard-Stimulus-Generators) and calling the `addStimulus()` method on the epoch passed to `prepareEpoch()`.
+
+```matlab
+function prepareEpoch(obj, epoch)
+    prepareEpoch@symphonyui.core.Protocol(obj, epoch);
+
+    gen = symphonyui.builtin.stimuli.PulseGenerator();
+
+    gen.preTime = obj.preTime;
+    gen.stimTime = obj.stimTime;
+    gen.tailTime = obj.tailTime;
+    gen.amplitude = obj.pulseAmplitude;
+    gen.mean = 0;
+    gen.sampleRate = obj.sampleRate;
+    gen.units = 'mV';
+
+    stimulus = gen.generate();
+    device = obj.rig.getDevice(obj.amp);
+
+    epoch.addStimulus(device, stimulus);
+end
+```
+
+Add a response from the amplifier in each epoch by calling `addResponse()`.
+
+```matlab
+function prepareEpoch(obj, epoch)
+    prepareEpoch@symphonyui.core.Protocol(obj, epoch);
+
+    gen = symphonyui.builtin.stimuli.PulseGenerator();
+
+    gen.preTime = obj.preTime;
+    gen.stimTime = obj.stimTime;
+    gen.tailTime = obj.tailTime;
+    gen.amplitude = obj.pulseAmplitude;
+    gen.mean = 0;
+    gen.sampleRate = obj.sampleRate;
+    gen.units = 'mV';
+
+    stimulus = gen.generate();
+    device = obj.rig.getDevice(obj.amp);
+
+    epoch.addStimulus(device, stimulus);
+    epoch.addResponse(device);
+end
+```
+
+You now have a `Protocol` that produces epochs with a pulse stimulus presented to, and a response recorded from, the amplifier device.
+
+### Step 4: Override shouldContinuePreparingEpochs
+The `Protocol` needs to indicate when it no longer wants to prepare any more epochs. This is generally done when the number of prepared epochs equals the number of epochs specified by the user through a protocol property, like `numberOfAverages`.
+
+All `Protocols` keep track of the current number of prepared epochs in a `numEpochsPrepared` property. Override the `shouldContinuePreparingEpochs()` method in "Demo" to return false when the `numEpochsPrepared` is greater than or equal to `numberOfAverages`.
+
+```matlab
+function tf = shouldContinuePreparingEpochs(obj)
+    tf = obj.numEpochsPrepared < obj.numberOfAverages;
+end
+```
+
+<table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
+<b>Note:</b> <code>shouldContinuePreparingEpochs()</code> and <code>shouldContinueRun</code> are some of the few <code>Protocol</code> methods you can override without worrying about calling their superclass method. However there is also no harm in doing so.
+</td></tr></tbody></table>
+
+You now have a `Protocol` that will prepare the number of epochs equal to the value of `numberOfAverages`.
+
+### Step 5: Override shouldContinueRun
+The `Protocol` also needs to indicate when it no longer wants to run. This is generally done when the number of completed epochs equals the number of epochs specified by the user.
+
+All `Protocols` keep track of the current number of completed epoch in a `numEpochsCompleted` property. Override the `shouldContinueRun()` method in "Demo" to return false when the `numEpochsCompleted` is greater than or equal to `numberOfAverages`.
+
+```matlab
+function tf = shouldContinueRun(obj)
+    tf = obj.numEpochsCompleted < obj.numberOfAverages;
+end
+```
+
+You now have a fully functioning `Protocol`.
+
+```matlab
+classdef Demo < symphonyui.core.Protocol
+
+    properties
+        amp = 'Amp'                     % Output amplifier
+        preTime = 50                    % Pulse leading duration (ms)
+        stimTime = 500                  % Pulse duration (ms)
+        tailTime = 50                   % Pulse trailing duration (ms)
+        pulseAmplitude = 100            % Pulse amplitude (mV)
+        numberOfAverages = 5            % Number of epochs
+    end
+
+    methods
+
+        function prepareEpoch(obj, epoch)
+            prepareEpoch@symphonyui.core.Protocol(obj, epoch);
+
+            gen = symphonyui.builtin.stimuli.PulseGenerator();
+
+            gen.preTime = obj.preTime;
+            gen.stimTime = obj.stimTime;
+            gen.tailTime = obj.tailTime;
+            gen.amplitude = obj.pulseAmplitude;
+            gen.mean = 0;
+            gen.sampleRate = obj.sampleRate;
+            gen.units = 'mV';
+
+            stimulus = gen.generate();
+            device = obj.rig.getDevice(obj.amp);
+
+            epoch.addStimulus(device, stimulus);
+            epoch.addResponse(device);
+        end
+
+        function tf = shouldContinuePreparingEpochs(obj)
+            tf = obj.numEpochsPrepared < obj.numberOfAverages;
+        end
+
+        function tf = shouldContinueRun(obj)
+            tf = obj.numEpochsCompleted < obj.numberOfAverages;
+        end
+
+    end
+
+end
+```
+
+If your personal package is in the Symphony path you should now be able to run the "Demo" `Protocol` from the main window (it will not show any figures while running, however, until you add [Figure Handlers](Add-Figure-Handlers-to-a-Protocol)).
+
+![run](images/write-a-protocol/run.png)
