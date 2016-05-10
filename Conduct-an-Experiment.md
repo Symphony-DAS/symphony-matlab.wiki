@@ -27,7 +27,7 @@ At the root of the **Entity Tree** is the `Experiment` entity. Every file contai
 ![experiment details](images/conduct-an-experiment/experiment-details.png)
 
 ### Step 2: Add a source hierarchy
-Before beginning an `EpochGroup` you must add at least one `Source` to your `Experiment`. `Sources` represent the subject of an experiment.
+Before recording data you must add at least one `Source` to your `Experiment`. `Sources` represent the subject of an experiment.
 
 Add a `Source` by selecting the **Add Source** button at the top of the **Data Manager** window. You will be prompted to select a parent and a `SourceDescription`. Like an `ExperimentDescription`, a `SourceDescription` describes metadata you want to attach to the `Source` entity. You can make your own `SourceDescriptions` but for now select a "Subject" description and press **Add**.
 
@@ -48,7 +48,7 @@ The "Subject" source now contains a nested `Source` called "Preparation".
 ### Step 3: Begin an epoch group
 Now that you have at least one `Source` in your `Experiment`, you can begin an `EpochGroup`. `EpochGroups` represent logical groups of `Epochs` within an experiment. `Epochs` are the fundamental unit of data in Symphony.
 
-Begin an `EpochGroup` by selecting the **Begin Epoch Group** button at the top of the **Data Manager** window. You will be prompted to select a parent, a `Source`, and a `EpochGroupDescription`.  You can make your own `EpochGroupDescriptions` but for now select the "Control" description, "Preparation" source, and press **Begin**.
+Begin an `EpochGroup` by selecting the **Begin Epoch Group** button at the top of the **Data Manager** window. You will be prompted to select a parent, a `Source`, and a `EpochGroupDescription`. Again, you can make your own `EpochGroupDescriptions` but for now select the "Control" description, "Preparation" source, and press **Begin**.
 
 ![begin epoch group](images/conduct-an-experiment/begin-epoch-group.png)
 

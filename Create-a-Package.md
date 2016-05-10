@@ -42,7 +42,7 @@ You should now have a package with no content.
 ![structure](images/create-a-package/structure.png)
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> If you share a domain name with a number of users, for instance in a lab settings where multiple lab members are using Symphony, you may want to consider adding an additional level in your directory structure to distinguish between users. For example, a user named "Bob" may store all his files in a package named edu.washington.riekelab.bob.\*, while a user named "Jill" may store all her files in a package named edu.washigton.riekelab.jill.\*.
+<b>Note:</b> If you share a domain name with a number of users, for instance in a lab settings where multiple lab members are using Symphony, you may want to consider adding an additional level in your directory structure to distinguish between users. For example, a user named "Bob" may store all his files in a package named edu.washington.riekelab.bob.*, while a user named "Jill" may store all her files in a package named edu.washigton.riekelab.jill.*.
 </td></tr></tbody></table>
 
 ### Step 2: Add your package to the Symphony path
@@ -55,7 +55,7 @@ When the **Options** window opens, select **Search Path** from the left-hand lis
 ![options](images/create-a-package/options.png)
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> The search path currently contains the Symphony examples directory. You may remove this directory or keep it until you start building out your own content.
+<b>Note:</b> The search path currently contains the Symphony examples directory. You may remove it but it may be good to keep it until you start building out your own content.
 </td></tr></tbody></table>
 
 Select **Add** and navigate to the directory containing your package.
@@ -65,7 +65,7 @@ Select **Add** and navigate to the directory containing your package.
 Choose the directory containing your package and select **Select Folder**.
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> You must choose the directory containing your package (the directory *containing* the directory starting with the + character). You cannot directly add directories starting with a + character to the Symphony path.
+<b>Note:</b> You must choose the directory containing your package (the directory <i>containing</i> the directory starting with the + character). You cannot directly add directories starting with a + character to the Symphony path.
 </td></tr></tbody></table>
 
 You will now see the directory listing in your Symphony path.

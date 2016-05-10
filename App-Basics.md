@@ -2,7 +2,7 @@ When you start Symphony, you are prompted to initialize a rig.
 
 ![initialize rig](images/app-basics/initialize-rig.png)
 
-Rigs, or more accurately `RigDescriptions`, describe the devices in your electrophysiology setup. Symphony comes with a few example `RigDescriptions`. Everyone can initialize the Empty description. The other example descriptions require specific hardware. Descriptions are covered in more detail later.
+Rigs are initialized by selecting a `RigDescription` and pressing **Initialize**. `RigDescriptions` describe the devices in a rig. Symphony comes with a few example `RigDescriptions`. Everyone can initialize with the Empty description. The other example descriptions require specific hardware, as indicated by their name. `RigDescriptions` are covered in more detail later.
 
 After initializing a rig, the main Symphony window appears.
 

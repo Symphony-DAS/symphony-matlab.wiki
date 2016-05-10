@@ -75,7 +75,7 @@ end
 ```
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> The <a href="http://www.mathworks.com/help/matlab/ref/import.html">import</a> statement simply allows you to refer to a class without specifying the entire package name.
+<b>Note:</b> The <a href="http://www.mathworks.com/help/matlab/ref/import.html">import</a> statement allows you to refer to a class without specifying the entire package name. Without it you would have to write out the entire package name when instantiating <code>HekaSimulationDaqController</code> (e.g. <code>daq = symphonyui.builtin.daqs.HekaSimulationDaqController()</code>)
 </td></tr></tbody></table>
 
 You now have a `RigDescription` that describes a rig with a simulated Heka DAQ interface.
@@ -129,7 +129,7 @@ You now have a `RigDescription` with a simulated Heka DAQ interface and two devi
 ### Step 4: Bind devices
 Now you must describe how your `Devices` are wired to the DAQ by binding them to `DaqStreams`. A `DaqStream` represents a hardware channel of a DAQ interface.
 
-Bind the Amp `Device` to analog output channel 0 by retrieving the analog output channel 0 `DaqStream` from the `DaqController` and passing it as a parameter to the `bindStream()` method of the `Device`.
+Bind the Amp `Device` to analog output channel 0 by retrieving the analog output channel 0 `DaqStream` from the `DaqController` and passing it as a parameter to the `bindStream()` method of the Amp `Device`.
 
 ```matlab
 function obj = Demo()
@@ -198,7 +198,7 @@ function obj = Demo()
 end
 ```
 
-The `RigDescription` is now complete.
+The "Demo" `RigDescription` is now complete.
 
 ```matlab
 classdef Demo < symphonyui.core.descriptions.RigDescription
@@ -226,6 +226,6 @@ classdef Demo < symphonyui.core.descriptions.RigDescription
 end
 ```
 
-If your personal package is in the Symphony path you should now be able to initialize the "Demo" `RigDescription` when starting Symphony.
+If your personal package is in the Symphony path you should now be able to initialize with the "Demo" `RigDescription` when starting Symphony.
 
 ![initialize rig](images/write-a-rig-description/initialize-rig.png)
