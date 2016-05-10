@@ -18,6 +18,8 @@ Generates a constant, zero-frequency, direct current stimulus.
 - sampleRate - Sample rate of generated stimulus (Hz)
 - units - Units of generated stimulus
 
+![dc](images/standard-stimulus-generators/dc.png)
+
 ### PulseGenerator
 *symphonyui.builtin.stimuli.PulseGenerator*  
 Generates a single rectangular pulse stimulus.
