@@ -9,3 +9,8 @@ A `Protocol` is an acquisition routine that defines a sequence of experimental t
 <li><a href="Create-Advanced-Protocol-Properties">Create Advanced Protocol Properties</a></li>
 <li><a href="Write-a-Noncontinuous-Protocol">Write a Noncontinuous Protocol</a></li>
 </ul>
+
+## Additional Information
+<ul class="list-unstyled">
+<li><a href="Standard-Stimulus-Generators">Standard Stimulus Generators</a></li>
+</ul>

@@ -15,6 +15,7 @@
   - [Add Online Analysis to a Protocol](Add-Online-Analysis-to-a-Protocol)
   - [Create Advanced Protocol Properties](Create-Advanced-Protocol-Properties)
   - [Write a Noncontinuous Protocol](Write-a-Noncontinuous-Protocol)
+  - [Standard Stimulus Generators](Standard-Stimulus-Generators)
 - [Entity Descriptions](Entity-Descriptions)
   - [Write an Experiment Description](Write-an-Experiment-Description)
   - [Write a Source Description](Write-a-Source-Description)
