@@ -14,3 +14,9 @@ A `Protocol` is an acquisition routine that defines a sequence of experimental t
 <li><a href="Acquisition-Control-Flow">Acquisition Control Flow</a></li>
 <li><a href="Standard-Stimulus-Generators">Standard Stimulus Generators</a></li>
 </ul>
+
+## Examples
+<ul class="list-unstyled">
+<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/LedPulse.m">LedPulse</a></li>
+<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/LedPulseFamily.m">LedPulseFamily</a></li>
+</ul>
