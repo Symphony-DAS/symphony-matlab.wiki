@@ -4,3 +4,8 @@
 <ul class="list-unstyled">
 <li><a href="Write-a-Module">Write a Module</a></li>
 </ul>
+
+## Examples
+<ul class="list-unstyled">
+<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bmodules/BackgroundControl.m">BackgroundControl</a></li>
+</ul>
