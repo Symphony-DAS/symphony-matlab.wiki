@@ -1,4 +1,4 @@
-This example shows how to write a `Protocol`.
+This tutorial shows how to write a `Protocol`.
 
 - [Step 1: Create a class](#step-1-create-a-class)
 - [Step 2: Add properties](#step-2-add-properties)
@@ -46,7 +46,7 @@ end
 You now have an empty `Protocol`.
 
 ### Step 2: Add properties
-The [properties](http://www.mathworks.com/help/matlab/matlab_oop/specifying-properties.html) of a `Protocol` define the user-configurable values that populate the **Protocol Properties** section of the main window when your `Protocol` is selected.
+The [properties](http://www.mathworks.com/help/matlab/matlab_oop/specifying-properties.html) of a `Protocol` define the user-configurable values that populate the **Protocol Properties** section of the main window when your protocol is selected.
 
 Add a few properties to the "Demo" properties block to accept user-configurable values for a pulse.
 
@@ -68,7 +68,7 @@ classdef Demo < symphonyui.core.Protocol
 end
 ```
 
-Add a [default value](http://www.mathworks.com/help/matlab/matlab_oop/specifying-properties.html#brqy3km-10) and comment to each property to make the `Protocol` more user-friendly.
+Add a [default value](http://www.mathworks.com/help/matlab/matlab_oop/specifying-properties.html#brqy3km-10) and comment to each property to make the protocol more user-friendly.
 
 ```matlab
 classdef Demo < symphonyui.core.Protocol
@@ -93,20 +93,20 @@ You now have a `Protocol` with user-configurable properties.
 ![properties](images/write-a-protocol/properties.png)
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> All <code>Protocols</code> inherit a "sampleRate" property.
+<b>Note:</b> All protocols inherit a "sampleRate" property.
 </td></tr></tbody></table>
 
 ### Step 3: Override prepareEpoch
-The behavior of a `Protocol` is defined by [overriding methods](http://www.mathworks.com/help/matlab/matlab_oop/modifying-superclass-methods-and-properties.html) of the `symphonyui.core.Protocol` superclass. The methods include (not a complete list):
+The behavior of a protocol is defined by [overriding methods](http://www.mathworks.com/help/matlab/matlab_oop/modifying-superclass-methods-and-properties.html) of the `symphonyui.core.Protocol` superclass. The methods include (not a complete list):
 
 - `prepareRun(obj)` - Override to do setup before any epochs have been run.
 - `prepareEpoch(obj, epoch)` - Override to add stimuli and responses to each new epoch.
 - `completeEpoch(obj, epoch)` - Override to perform post-epoch clean up, analysis, etc.
 - `shouldContinuePreparingEpochs(obj)` - Override to indicate if more epochs should be prepared.
-- `shouldContinueRun(obj)` - Override to indicate if the `Protocol` should continue running.
+- `shouldContinueRun(obj)` - Override to indicate if the protocol should continue running.
 - `completeRun(obj)` - Override to perform any clean up, post-analysis, etc. after all epochs have been run.
 
-Override the `prepareEpoch()` method in the "Demo" `Protocol` so you can add a stimulus and response to each epoch.
+Override the `prepareEpoch()` method in the "Demo" protocol so you can add a stimulus and response to each epoch.
 
 ```matlab
 classdef Demo < symphonyui.core.Protocol
@@ -190,9 +190,9 @@ end
 You now have a `Protocol` that produces epochs with a pulse stimulus presented to, and a response recorded from, the amplifier device.
 
 ### Step 4: Override shouldContinuePreparingEpochs
-The `Protocol` needs to indicate when it no longer wants to prepare any more epochs. This is generally done when the number of prepared epochs equals the number of epochs specified by the user through a protocol property, like `numberOfAverages`.
+A protocol needs to indicate when it no longer wants to prepare any more epochs. This is generally done when the number of prepared epochs equals the number of epochs specified by the user through a protocol property, like `numberOfAverages`.
 
-All `Protocols` keep track of the current number of prepared epochs in a `numEpochsPrepared` property. Override the `shouldContinuePreparingEpochs()` method in "Demo" to return false when the `numEpochsPrepared` is greater than or equal to `numberOfAverages`.
+All protocols keep track of the current number of prepared epochs in a `numEpochsPrepared` property. Override the `shouldContinuePreparingEpochs()` method in "Demo" to return false when the `numEpochsPrepared` is greater than or equal to `numberOfAverages`.
 
 ```matlab
 function tf = shouldContinuePreparingEpochs(obj)
@@ -201,15 +201,15 @@ end
 ```
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> <code>shouldContinuePreparingEpochs()</code> and <code>shouldContinueRun</code> are some of the few <code>Protocol</code> methods you can override without worrying about calling their superclass method. However there is also no harm in doing so.
+<b>Note:</b> <code>shouldContinuePreparingEpochs()</code> and <code>shouldContinueRun</code> are some of the few protocol methods you can override without worrying about calling their superclass method. However there is also no harm in doing so.
 </td></tr></tbody></table>
 
 You now have a `Protocol` that will prepare the number of epochs equal to the value of `numberOfAverages`.
 
 ### Step 5: Override shouldContinueRun
-The `Protocol` also needs to indicate when it no longer wants to run. This is generally done when the number of completed epochs equals the number of epochs specified by the user.
+A protocol also needs to indicate when it no longer wants to run. This is generally done when the number of completed epochs equals the number of epochs specified by the user.
 
-All `Protocols` keep track of the current number of completed epoch in a `numEpochsCompleted` property. Override the `shouldContinueRun()` method in "Demo" to return false when the `numEpochsCompleted` is greater than or equal to `numberOfAverages`.
+All protocols keep track of the current number of completed epoch in a `numEpochsCompleted` property. Override the `shouldContinueRun()` method in "Demo" to return false when the `numEpochsCompleted` is greater than or equal to `numberOfAverages`.
 
 ```matlab
 function tf = shouldContinueRun(obj)
@@ -266,6 +266,6 @@ classdef Demo < symphonyui.core.Protocol
 end
 ```
 
-If your personal package is in the Symphony path you should now be able to run the "Demo" `Protocol` from the main window (it will not show any figures while running, however, until you add [Figure Handlers](Add-Figure-Handlers-to-a-Protocol)).
+If your personal package is in the Symphony path you should now be able to run the "Demo" protocol from the main window (it will not show any figures while running, however, until you add [Figure Handlers](Add-Figure-Handlers-to-a-Protocol)).
 
 ![run](images/write-a-protocol/run.png)

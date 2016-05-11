@@ -1,4 +1,4 @@
-This example shows how to write a `RigDescription`.
+This tutorial shows how to write a `RigDescription`.
 
 - [Step 1: Create a class](#step-1-create-a-class)
 - [Step 2: Set the DAQ controller](#step-2-set-the-daq-controller)
@@ -63,7 +63,7 @@ A `DaqController` manages an A/D device such as an ITC-18. Symphony comes with t
 - `symphonyui.builtin.daqs.HekaDaqController` - Manages a Heka/Instrutech DAQ interface (ITC-16, ITC-18, or ITC-1600).
 - `symphonyui.builtin.daqs.HekaSimulationDaqController` - Manages a simulated Heka/Instrutech DAQ interface (requires no attached hardware).
 
-Set the "Demo" `DaqController` by instantiating a `HekaSimulationDaqController` in the constructor method and assigning it to the `daqController` property of the description.
+Set the "Demo" description controller by instantiating a `HekaSimulationDaqController` in the constructor method and assigning it to the `daqController` property of the description.
 
 ```matlab
 function obj = Demo()
@@ -88,7 +88,7 @@ A `Device` represents a single physical hardware device attached to a rig. Symph
 - `symphonyui.builtin.devices.UnitConvertingDevice` - Represents a generic device (LED, valve, temperature controller, etc.).
 - `symphonyui.builtin.devices.CalibratedDevice` - Represents a `UnitConvertingDevice` with an associated lookup table (LUT).
 
-Add a `MultiClampDevice` named "Amp" to the "Demo" `RigDescription` by instantiating an instance and passing it as a parameter to the `addDevice()` method.
+Add a `MultiClampDevice` named "Amp" to the "Demo" description by instantiating an instance and passing it as a parameter to the `addDevice()` method.
 
 ```matlab
 function obj = Demo()
@@ -104,7 +104,7 @@ function obj = Demo()
 end
 ```
 
-Now add a `UnitConvertingDevice` named "Green LED".
+Add a `UnitConvertingDevice` named "Green LED".
 
 ```matlab
 function obj = Demo()
@@ -127,9 +127,9 @@ end
 You now have a `RigDescription` with a simulated Heka DAQ interface and two devices.
 
 ### Step 4: Bind devices
-Now you must describe how your `Devices` are wired to the DAQ by binding them to `DaqStreams`. A `DaqStream` represents a hardware channel of a DAQ interface.
+You must describe how your devices are wired to the DAQ by binding them to `DaqStreams`. A `DaqStream` represents a hardware channel of a DAQ interface.
 
-Bind the Amp `Device` to analog output channel 0 by retrieving the analog output channel 0 `DaqStream` from the `DaqController` and passing it as a parameter to the `bindStream()` method of the Amp `Device`.
+Bind the Amp device to analog output channel 0 by retrieving the analog output channel 0 `DaqStream` from the controller and passing it as a parameter to the `bindStream()` method of the Amp device.
 
 ```matlab
 function obj = Demo()
@@ -152,7 +152,7 @@ function obj = Demo()
 end
 ```
 
-Do the same to additionally bind the Amp `Device` to analog input channel 0 and the Green LED `Device` to analog output channel 1.
+Do the same to additionally bind the Amp device to analog input channel 0 and the Green LED device to analog output channel 1.
 
 ```matlab
 function obj = Demo()
@@ -198,7 +198,7 @@ function obj = Demo()
 end
 ```
 
-The "Demo" `RigDescription` is now complete.
+The "Demo" description is now complete.
 
 ```matlab
 classdef Demo < symphonyui.core.descriptions.RigDescription
@@ -226,6 +226,6 @@ classdef Demo < symphonyui.core.descriptions.RigDescription
 end
 ```
 
-If your personal package is in the Symphony path you should now be able to initialize with the "Demo" `RigDescription` when starting Symphony.
+If your personal package is in the Symphony path you should now be able to initialize with the "Demo" description when starting Symphony.
 
 ![initialize rig](images/write-a-rig-description/initialize-rig.png)

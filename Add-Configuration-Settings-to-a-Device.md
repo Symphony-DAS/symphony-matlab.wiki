@@ -1,13 +1,13 @@
-You can attach arbitrary key/value pairs, called configuration settings, to a `Device`. Configuration settings can be used to document the state of a `Device` during an experiment, such as its gain, mode, NDFs, etc. These settings may either be added on-the-fly in the **Devices** window after initializing a rig, or explicitly defined in a `RigDescription`. Configuration settings are saved with each `Epoch`.
+You can attach arbitrary key/value pairs, called configuration settings, to a device. Configuration settings can be used to document the state of a device during an experiment, such as its gain, mode, NDFs, etc. These settings may either be added on-the-fly in the **Devices** window after initializing a rig, or explicitly defined in a `RigDescription`.
 
-This example shows how to add configuration settings to a `Device` within a `RigDescription`.
+This tutorial shows how to add configuration settings to a device within a `RigDescription`.
 
 - [Step 1: Open or create a rig description](#step-1-open-or-create-a-rig-description)
 - [Step 2: Add configuration settings](#step-2-add-configuration-settings)
 - [Step 3: Constrain setting values](#step-3-constain-setting-values)
 
 ### Step 1: Open or create a rig description
-Open or recreate the ["Demo"](Write-a-Rig-Description) `RigDescription` so you have something to work with.
+Open or recreate the ["Demo" description](Write-a-Rig-Description) so you have something to work with.
 
 ```matlab
 classdef Demo < symphonyui.core.descriptions.RigDescription
@@ -36,20 +36,20 @@ end
 ```
 
 ### Step 2: Add configuration settings
-Add a configuration setting named "ndfs" with an initial value of "0.3" to the "Green LED" `Device` by adding a line calling the `addConfigurationSetting()` method.
+Add a configuration setting named "ndfs" with an initial value of "0.3" to the "Green LED" device by adding a line calling the `addConfigurationSetting()` method.
 
 ```matlab
 green.addConfigurationSetting('ndfs', '0.3');
 ```
 
-Add configuration setting named "gain" with an initial value of "high" to the "Green LED" `Device` by adding another line calling the `addConfigurationSetting()` method.
+Add a configuration setting named "gain" with an initial value of "high" to the "Green LED" device by adding another line calling the `addConfigurationSetting()` method.
 
 ```matlab
 green.addConfigurationSetting('ndfs', '0.3');
 green.addConfigurationSetting('gain', 'high');
 ```
 
-The "Green LED" `Device` now has two configuration settings.
+The "Green LED" device now has two configuration settings.
 
 ```matlab
 classdef Demo < symphonyui.core.descriptions.RigDescription
@@ -79,12 +79,12 @@ classdef Demo < symphonyui.core.descriptions.RigDescription
 end
 ```
 
-Initialize the "Demo" `RigDescription` in Symphony and select **Configure > Devices** to view and edit these settings.
+Initialize the "Demo" description in Symphony and select **Configure > Devices** to view and edit the configuration settings.
 
 ![edit settings](images/add-configuration-settings-to-a-device/edit-settings.png)
 
 ### Step 3: Constrain setting values
-Configuration settings use the same [`PropertyDescriptor`](Property-Descriptors) system used throughout Symphony. Therefore you have the capability to constrain setting values based on a `PropertyType` you specify when adding the setting.
+Configuration settings use the same [`PropertyDescriptor` system](Property-Descriptors) used throughout Symphony. Therefore you have the capability to constrain setting values by type.
 
 Edit the line where you add the "ndfs" configuration setting to specify a `PropertyType` that constrains the value to a set of possible values.
 
@@ -104,7 +104,7 @@ green.addConfigurationSetting('gain', 'high', ...
     'type', PropertyType('char', 'row', {'low', 'medium', 'high'}));
 ```
 
-Now if you reinitialize the "Demo" `RigDescription` in Symphony and select **Configure > Devices** you will see that the configuration setting values are constrained based on the `PropertyTypes` you specified.
+Now if you reinitialize the "Demo" description in Symphony and select **Configure > Devices** you will see that the configuration setting values are constrained by the types you specified.
 
  ![constrained1](images/add-configuration-settings-to-a-device/constrained1.png)
 
