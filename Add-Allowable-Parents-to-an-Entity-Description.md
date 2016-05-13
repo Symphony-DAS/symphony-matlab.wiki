@@ -85,7 +85,7 @@ classdef Cell < symphonyui.core.persistent.descriptions.SourceDescription
 end
 ```
 
-If you now attempt to add a source to experiment, Symphony will only allow adding a "Subject" source at the top level and a "Cell" source below it.
+If you now attempt to add a source to an experiment, Symphony will only allow adding a "Subject" source at the top level and a "Cell" source below it.
 
 ![add subject](images/add-allowable-parents-to-an-entity-description/add-subject.png)
 

@@ -48,11 +48,6 @@ green.addResource('spectrum', table);
 Add a resource named "calibration" with a value of 1.2 to the "Green LED" device by adding another line calling the `addResource()` method.
 
 ```matlab
-table = [ ...
-    321, 0.00;
-    513, 0.72;
-    741, 0.00];
-green.addResource('spectrum', table);
 green.addResource('calibration', 1.2);
 ```
 

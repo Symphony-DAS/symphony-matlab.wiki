@@ -39,11 +39,6 @@ obj.addResource('spectrum', table);
 Add a resource named "collectingArea" with a value of 0.20 by adding another line calling the `addResource()` method.
 
 ```matlab
-table = [ ...
-    321, 0.00;
-    513, 0.72;
-    741, 0.00];
-obj.addResource('spectrum', table);
 obj.addResource('collectingArea', 0.20);
 ```
 

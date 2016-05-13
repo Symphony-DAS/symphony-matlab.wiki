@@ -45,7 +45,6 @@ green.addConfigurationSetting('ndfs', '0.3');
 Add a configuration setting named "gain" with an initial value of "high" to the "Green LED" device by adding another line calling the `addConfigurationSetting()` method.
 
 ```matlab
-green.addConfigurationSetting('ndfs', '0.3');
 green.addConfigurationSetting('gain', 'high');
 ```
 
