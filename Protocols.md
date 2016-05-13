@@ -13,6 +13,7 @@ A `Protocol` is an acquisition routine that defines a sequence of experimental t
 <ul class="list-unstyled">
 <li><a href="Acquisition-Control-Flow">Acquisition Control Flow</a></li>
 <li><a href="Standard-Stimulus-Generators">Standard Stimulus Generators</a></li>
+<li><a href="Property-Descriptor-System">Property Descriptor System</a></li>
 </ul>
 
 ## Examples

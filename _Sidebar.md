@@ -16,6 +16,7 @@
   - [Create Advanced Protocol Properties](Create-Advanced-Protocol-Properties)
   - [Acquisition Control Flow](Acquisition-Control-Flow)
   - [Standard Stimulus Generators](Standard-Stimulus-Generators)
+  - [Property Descriptor System](Property-Descriptor-System)
 - [Entity Descriptions](Entity-Descriptions)
   - [Write an Entity Description](Write-an-Entity-Description)
   - [Add Allowable Parents to an Entity Description](Add-Allowable-Parents-to-an-Entity-Description)
