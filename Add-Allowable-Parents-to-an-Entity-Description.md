@@ -50,7 +50,7 @@ obj.addAllowableParentType('edu.washington.riekelab.sources.Subject');
 ```
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> You will need to replace 'edu.washington.riekelab.sources.' with your own package prefix.
+<b>Note:</b> You will need to replace "edu.washington.riekelab.sources." with your own package prefix.
 </td></tr></tbody></table>
 
 The two descriptions now define one allowable parent type each.
