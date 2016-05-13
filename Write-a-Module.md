@@ -100,7 +100,7 @@ end
 ```
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> Symphony includes the <a href="http://www.mathworks.com/matlabcentral/fileexchange/47982-gui-layout-toolbox">GUI Layout Toolbox</a>, seen being used to create a layout above. While not required, it is highly recommended that you learn to use the layout toolbox if you want to make anything more than the simplest module UI.
+<b>Note:</b> Symphony includes the <a href="http://www.mathworks.com/matlabcentral/fileexchange/47982-gui-layout-toolbox">GUI Layout Toolbox</a>, seen being used to create a layout above. While not required, it is highly recommended that you use the layout toolbox if you want to make anything more than the simplest module UI.
 </td></tr></tbody></table>
 
 You now have a `Module` with a single button.
@@ -108,7 +108,7 @@ You now have a `Module` with a single button.
 ![module](images/write-a-module/module.png)
 
 ### Step 3: Use services
-The Symphony app is built on top of three services that all modules have access to:
+The Symphony app is built on three services that all modules have access to:
 
 - `symphonyui.app.AcquistionService` - Contains methods related to selecting and controlling protocols.
 - `symphonyui.app.ConfigurationService` - Contains methods related to initializing and controlling rigs.
