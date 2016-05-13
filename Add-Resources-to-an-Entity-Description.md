@@ -1,6 +1,6 @@
 You can attach arbitrary data, called resources, to an entity. Resources can be used to document information about an entity, such as its collecting area or spectrum. Resources can be explicitly defined in an `EntityDescription`.
 
-This tutorial shows how to add resources to a `EntityDescription`.
+This tutorial shows how to add resources to an `EntityDescription`.
 
 - [Step 1: Open or create an entity description](#step-1-open-or-create-an-entity-description)
 - [Step 2: Add resources](#step-2-add-resources)
