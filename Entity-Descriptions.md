@@ -1,5 +1,7 @@
 <!-- description: Define the metadata and structure of experiments -->
 
+An `EntityDescription` describes the metadata of an entity within an experiment. For example, you might want a source to include metadata such as id, sex, age, and weight, and an epoch group to include metadata such as solution additions, recording technique, and series resistance. There are three types of `EntityDescription`: `ExperimentDescription`, `SourceDescription`, and `EpochGroupDescription`.
+
 ## Tutorials
 <ul class="list-unstyled">
 <li><a href="Write-an-Entity-Description">Write an Entity Description</a></li>

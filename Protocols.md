@@ -1,6 +1,6 @@
 <!-- description: Create acquisition routines -->
 
-A `Protocol` is an acquisition routine that defines a sequence of experimental trials, called epochs. Each epoch may present a set of stimuli and record a set of responses from devices in the current rig. A protocol may also define online analysis to perform as it is run.
+A `Protocol` is an acquisition routine that defines a sequence of experimental trials, called epochs. Each epoch may present a set of stimuli and record a set of responses from devices in the current rig. A protocol may also define online analysis to perform.
 
 ## Tutorials
 <ul class="list-unstyled">
