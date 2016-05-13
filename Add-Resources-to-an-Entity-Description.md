@@ -26,7 +26,7 @@ end
 ```
 
 ### Step 2: Add resources
-Add a resource named "spectrum" with data from a table to the description by adding a line calling the `addResource()` method.
+Add a resource named "spectrum" with data from a table by adding a line calling the `addResource()` method.
 
 ```matlab
 table = [ ...
@@ -36,7 +36,7 @@ table = [ ...
 obj.addResource('spectrum', table);
 ```
 
-Add a resource named "collectingArea" with a value of 0.20 to the description by adding another line calling the `addResource()` method.
+Add a resource named "collectingArea" with a value of 0.20 by adding another line calling the `addResource()` method.
 
 ```matlab
 table = [ ...
@@ -78,7 +78,7 @@ Resources can be accessed within protocols by using the `getResource()` method.
 ```matlab
 experiment = obj.persistor.experiment;
 sources = experiment.sources;
-demo = sources{1};
-spectrum = demo.getResource('spectrum');
-collectingArea = demo.getResource('collectingArea');
+demoSource = sources{1};
+spectrum = demoSource.getResource('spectrum');
+collectingArea = demoSource.getResource('collectingArea');
 ```
