@@ -11,8 +11,7 @@ A `RigDescription` describes the devices in an electrophysiology setup. In a typ
 
 ## Examples
 <ul class="list-unstyled">
-<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Brigs/Empty.m">Empty</a></li>
-<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Brigs/HekaDaqWithAxopatch.m">HekaDaqWithAxopatch</a></li>
-<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Brigs/HekaDaqWithMultiClamp.m">HekaDaqWithMultiClamp</a></li>
-<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Brigs/SimulatedDaqWithMultiClamp.m">SimulatedDaqWithMultiClamp</a></li>
+<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Brigs/HekaDaqWithAxopatch.m">Heka DAQ with Axopatch</a></li>
+<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Brigs/HekaDaqWithMultiClamp.m">Heka DAQ with MultiClamp</a></li>
+<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Brigs/SimulatedDaqWithMultiClamp.m">Simulated DAQ with MultiClamp</a></li>
 </ul>
