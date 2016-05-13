@@ -1,6 +1,6 @@
-You can attach arbitrary data, called resources, to a device. Resources can be used to document external resources used by a device during an experiment, such as a calibration data or spectrum. Resources can be explicitly define in a `RigDescription`.
+You can attach arbitrary data, called resources, to a device. Resources can be used to document information about a device, such as its calibration data or spectrum. Resources can be explicitly defined in a `RigDescription`.
 
-This tutorial shows how to add a resource to a device within a `RigDescription`.
+This tutorial shows how to add resources to a device within a `RigDescription`.
 
 - [Step 1: Open or create a rig description](#step-1-open-or-create-a-rig-description)
 - [Step 2: Add resources](#step-2-add-resources)

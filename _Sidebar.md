@@ -18,6 +18,8 @@
   - [Standard Stimulus Generators](Standard-Stimulus-Generators)
 - [Entity Descriptions](Entity-Descriptions)
   - [Write an Entity Description](Write-an-Entity-Description)
+  - [Add Allowable Parents to an Entity Description](Add-Allowable-Parents-to-an-Entity-Description)
+  - [Add Resources to an Entity Description](Add-Resources-to-an-Entity-Description)
 - [Modules](Modules)
   - [Write a Module](Write-a-Module)
 - [Symphony Development](Symphony-Development)
