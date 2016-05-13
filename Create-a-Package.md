@@ -31,6 +31,7 @@ mypackage/                      % Directory containing your package
 |   |   |-- +riekelab
 |   |   |   |-- +epochgroups    % Contains your custom EpochGroupDescriptions
 |   |   |   |-- +experiments    % Contains your custom ExperimentDescriptions
+|   |   |   |-- +figures        % Contains your custom FigureHandlers
 |   |   |   |-- +modules        % Contains your custom Modules
 |   |   |   |-- +protocols      % Contains your custom Protocols
 |   |   |   |-- +rigs           % Contains your custom RigDescriptions
