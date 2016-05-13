@@ -13,6 +13,7 @@
 - [Protocols](Protocols)
   - [Write a Protocol](Write-a-Protocol)
   - [Add Figure Handlers to a Protocol](Add-Figure-Handlers-to-a-Protocol)
+  - [Set the Preview for a Protocol](Set-the-Preview-for-a-Protocol)
   - [Create Advanced Protocol Properties](Create-Advanced-Protocol-Properties)
   - [Write a Figure Handler](Write-a-Figure-Handler)
   - [Acquisition Control Flow](Acquisition-Control-Flow)

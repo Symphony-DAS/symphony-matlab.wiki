@@ -1,11 +1,12 @@
 <!-- description: Create acquisition routines -->
 
-A `Protocol` is an acquisition routine that defines a sequence of experimental trials, called epochs. Each epoch may present a set of stimuli and record a set of responses from devices in the current rig. A protocol may also define online analysis to perform.
+A `Protocol` is an acquisition routine that defines a sequence of experimental trials, called epochs. Each epoch may present a set of stimuli and record a set of responses from devices in the current rig. A protocol may also define online analysis to perform, typically through the use of `FigureHandlers`.
 
 ## Tutorials
 <ul class="list-unstyled">
 <li><a href="Write-a-Protocol">Write a Protocol</a></li>
 <li><a href="Add-Figure-Handlers-to-a-Protocol">Add Figure Handlers to a Protocol</a></li>
+<li><a href="Set-the-Preview-for-a-Protocol">Set the Preview for a Protocol</a></li>
 <li><a href="Create-Advanced-Protocol-Properties">Create Advanced Protocol Properties</a></li>
 <li><a href="Write-a-Figure-Handler">Write a Figure Handler</a></li>
 </ul>
