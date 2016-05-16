@@ -2,7 +2,6 @@ This tutorial shows how to write an `EntityDescription`.
 
 - [Step 1: Create a class](#step-1-create-a-class)
 - [Step 2: Add properties](#step-2-add-properties)
-- [Step 3: Constrain property values](#step-3-constrain-property-values)
 
 ### Step 1: Create a class
 An `EntityDescription` is simply a MATLAB class that [subclasses](http://www.mathworks.com/help/matlab/matlab_oop/creating-subclasses--syntax-and-techniques.html) from `symphonyui.core.persistent.descriptions.ExperimentDescription`, `symphonyui.core.persistent.descriptions.SourceDescription`, or `symphonyui.core.persistent.descriptions.EpochGroupDescription`.
@@ -96,28 +95,3 @@ end
 Create a new file in Symphony and add a source using the "Demo" description to view and edit the properties.
 
 ![edit properties](images/write-an-entity-description/edit-properties.png)
-
-## Step 4: Constrain property values
-Description properties use the same [property descriptor system](Property-Descriptors) used throughout Symphony. Therefore you have the capability to constrain property values by type.
-
-Edit the line where you add the "id" property to specify a `PropertyType` that constrains the value to a double.
-
-```matlab
-obj.addProperty('id', 0, ...
-    'type', symphonyui.core.PropertyType('denserealdouble', 'scalar'));
-```
-
-<table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> You must change the initial value to 0 because you are specifying a "denserealdouble" <code>PropertyType</code> and the initial value must now be a denserealdouble.
-</td></tr></tbody></table>
-
-Edit the line where you add the "sex" property to specify a `PropertyType` that constrains the value to a selection of possible values.
-
-```matlab
-obj.addProperty('sex', '', ...
-    'type', symphonyui.core.PropertyType('char', 'row', {'', 'male', 'female', 'hermaphrodite'}));
-```
-
-Now if you add a source using the "Demo" description you will see that the property values are constrained by the types you specified.
-
-![constrained](images/write-an-entity-description/constrained.png)

@@ -21,6 +21,8 @@
   - [Add Allowable Parents to an Entity Description](Add-Allowable-Parents-to-an-Entity-Description)
   - [Add Resources to an Entity Description](Add-Resources-to-an-Entity-Description)
 - [Property Descriptors](Property-Descriptors)
+  - [Use Property Descriptors in a Protocol](Use-Property-Descriptors-in-a-Protocol)
+  - [Use Property Descriptors in a Description](Use-Property-Descriptors-in-a-Description)
 - [Modules](Modules)
   - [Write a Module](Write-a-Module)
 - [Symphony Development](Symphony-Development)
