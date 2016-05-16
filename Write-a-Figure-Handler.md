@@ -102,3 +102,106 @@ You now have a `FigureHandler` with an empty plot.
 ![handler](images/write-a-figure-handler/handler.png)
 
 ### Step 3: Override handleEpoch
+When a protocol completes an epoch, it passes the completed epoch to the `handleEpoch()` method of all open figure handlers. A figure handler then decides how to update its figure.
+
+Override the `handleEpoch()` method in the "Demo" handler so you can define what it does when an epoch completes.
+
+```matlab
+classdef Demo < symphonyui.core.FigureHandler
+
+    properties
+        device
+        axesHandle
+    end
+
+    methods
+
+        function obj = Demo(device)
+            obj.device = device;
+            obj.axesHandle = axes('Parent', obj.figureHandle);
+        end
+
+        function handleEpoch(obj, epoch)
+
+        end
+
+    end
+
+end
+```
+
+Get the quantities and units of the response from the specified device for each completed epoch by using the `getResponse()` method on the epoch and the `getData()` method on the response.
+
+```matlab
+function handleEpoch(obj, epoch)
+    response = epoch.getResponse(obj.device);
+    [quantities, units] = response.getData();
+end
+```
+
+Get the sample rate of the response in hertz by using the `quantityInBaseUnits` of the response `sampleRate` property.
+
+```matlab
+function handleEpoch(obj, epoch)
+    response = epoch.getResponse(obj.device);
+    [quantities, units] = response.getData();
+
+    sampleRate = response.sampleRate.quantityInBaseUnits;
+end
+```
+
+Plot the response over time on the handler axes.
+
+```matlab
+function handleEpoch(obj, epoch)
+    response = epoch.getResponse(obj.device);
+    [quantities, units] = response.getData();
+
+    sampleRate = response.sampleRate.quantityInBaseUnits;
+
+    x = (1:numel(quantities)) / sampleRate;
+    y = quantities;
+    plot(obj.axesHandle, x, y);
+end
+```
+
+You now have a `FigureHandler` that plots the response of a specified device when each epoch completes.
+
+```matlab
+classdef Demo < symphonyui.core.FigureHandler
+
+    properties
+        device
+        axesHandle
+    end
+
+    methods
+
+        function obj = Demo(device)
+            obj.device = device;
+            obj.axesHandle = axes('Parent', obj.figureHandle);
+        end
+
+        function handleEpoch(obj, epoch)
+            response = epoch.getResponse(obj.device);
+            [quantities, units] = response.getData();
+
+            sampleRate = response.sampleRate.quantityInBaseUnits;
+
+            x = (1:numel(quantities)) / sampleRate;
+            y = quantities;
+            plot(obj.axesHandle, x, y);
+        end
+
+    end
+
+end
+```
+
+[Show it in a protocol](Show-Figure-Handlers-in-a-Protocol).
+
+```matlab
+obj.showFigure('edu.washington.riekelab.figures.Demo', obj.rig.getDevice(obj.amp));
+```
+
+![handler with data](images/write-a-figure-handler/handler-with-data.png)
