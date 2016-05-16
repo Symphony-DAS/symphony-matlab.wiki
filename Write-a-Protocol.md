@@ -201,7 +201,7 @@ end
 ```
 
 <table cellspacing="0" class="note" summary="Note" cellpadding="5" border="1"><tbody><tr width="90%"><td>
-<b>Note:</b> <code>shouldContinuePreparingEpochs()</code> and <code>shouldContinueRun</code> are some of the few protocol methods you can override without worrying about calling their superclass method. However there is also no harm in doing so.
+<b>Note:</b> <code>shouldContinuePreparingEpochs()</code> and <code>shouldContinueRun()</code> are some of the few protocol methods you can override without worrying about calling their superclass method. However there is also no harm in doing so.
 </td></tr></tbody></table>
 
 You now have a `Protocol` that will prepare the number of epochs equal to the value of `numberOfAverages`.
@@ -266,6 +266,6 @@ classdef Demo < symphonyui.core.Protocol
 end
 ```
 
-If your personal package is in the Symphony path you should now be able to run the "Demo" protocol from the main window (it will not show any figures while running, however, until you add [Figure Handlers](Add-Figure-Handlers-to-a-Protocol)).
+If your personal package is in the Symphony path you should now be able to run the "Demo" protocol from the main window (it will not show any figures while running, however, until you [show figure handlers](Show-Figure-Handlers-in-a-Protocol)).
 
 ![run](images/write-a-protocol/run.png)

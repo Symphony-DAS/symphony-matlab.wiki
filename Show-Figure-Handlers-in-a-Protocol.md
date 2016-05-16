@@ -146,7 +146,7 @@ function prepareRun(obj)
 end
 ```
 
-The "Demo" protocol now displays two figures when it is run.
+The "Demo" protocol now displays two figures when it is run. Each figure automatically updates when an epoch completes.
 
 ![response](images/show-figure-handlers-in-a-protocol/response.png)
 
