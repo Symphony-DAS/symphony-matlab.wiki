@@ -16,7 +16,7 @@ Create acquisition routines
 Define the metadata and structure of experiments
 
 ### [Property Descriptors](Property-Descriptors)
-Constrain property values
+Change how properties are displayed and edited
 
 ### [Modules](Modules)  
 Extend Symphony with custom GUIs

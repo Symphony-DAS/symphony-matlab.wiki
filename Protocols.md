@@ -7,13 +7,11 @@ A `Protocol` is an acquisition routine that defines a sequence of experimental t
 <li><a href="Write-a-Protocol">Write a Protocol</a></li>
 <li><a href="Show-Figure-Handlers-in-a-Protocol">Show Figure Handlers in a Protocol</a></li>
 <li><a href="Set-the-Preview-for-a-Protocol">Set the Preview for a Protocol</a></li>
-<li><a href="Create-Advanced-Protocol-Properties">Create Advanced Protocol Properties</a></li>
 <li><a href="Write-a-Figure-Handler">Write a Figure Handler</a></li>
 </ul>
 
 ## Information
 <ul class="list-unstyled">
-<li><a href="Acquisition-Control-Flow">Acquisition Control Flow</a></li>
 <li><a href="Standard-Stimulus-Generators">Standard Stimulus Generators</a></li>
 </ul>
 
