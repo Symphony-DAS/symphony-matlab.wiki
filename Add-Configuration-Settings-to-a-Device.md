@@ -83,7 +83,7 @@ Initialize the "Demo" description in Symphony and select **Configure > Devices**
 ![edit settings](images/add-configuration-settings-to-a-device/edit-settings.png)
 
 ### Step 3: Constrain setting values
-Configuration settings use the same [property descriptor system](Property-Descriptor-System) used throughout Symphony. Therefore you have the capability to constrain setting values by type.
+Configuration settings use the same [property descriptor system](Property-Descriptors) used throughout Symphony. Therefore you have the capability to constrain setting values by type.
 
 Edit the line where you add the "ndfs" configuration setting to specify a `PropertyType` that constrains the value to a set of possible values.
 

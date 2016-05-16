@@ -15,7 +15,6 @@ A `Protocol` is an acquisition routine that defines a sequence of experimental t
 <ul class="list-unstyled">
 <li><a href="Acquisition-Control-Flow">Acquisition Control Flow</a></li>
 <li><a href="Standard-Stimulus-Generators">Standard Stimulus Generators</a></li>
-<li><a href="Property-Descriptor-System">Property Descriptor System</a></li>
 </ul>
 
 ## Examples
@@ -23,7 +22,6 @@ A `Protocol` is an acquisition routine that defines a sequence of experimental t
 <ul class="list-unstyled">
 <li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/LedPulse.m">Led Pulse</a></li>
 <li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/LedPulseFamily.m">Led Pulse Family</a></li>
-<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/PropertyDemo.m">Property Demo</a></li>
 <li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/Pulse.m">Pulse</a></li>
 <li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/PulseFamily.m">Pulse Family</a></li>
 <li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/Ramp.m">Ramp</a></li>

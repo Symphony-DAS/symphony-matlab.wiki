@@ -1,0 +1,14 @@
+<!-- description: Create acquisition routines -->
+
+A `PropertyDescriptor` describes a single property within a protocol or description. A `PropertyDescriptor` can be used to restrict a property's type or domain, specify a property's category, set a property to be hidden or read-only, and more.
+
+## Examples
+### Protocols
+<ul class="list-unstyled">
+<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bprotocols/PropertyDemo.m">Property Demo</a></li>
+</ul>
+
+### Descriptions
+<ul class="list-unstyled">
+<li><a href="https://github.com/Symphony-DAS/symphony-matlab2/blob/master/src/main/resources/examples/%2Bio/%2Bgithub/%2Bsymphony_das/%2Bsources/PropertyDemo.m">Property Demo</a></li>
+</ul>

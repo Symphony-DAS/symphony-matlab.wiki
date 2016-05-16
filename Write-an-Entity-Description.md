@@ -98,7 +98,7 @@ Create a new file in Symphony and add a source using the "Demo" description to v
 ![edit properties](images/write-an-entity-description/edit-properties.png)
 
 ## Step 4: Constrain property values
-Description properties use the same [property descriptor system](Property-Descriptor-System) used throughout Symphony. Therefore you have the capability to constrain property values by type.
+Description properties use the same [property descriptor system](Property-Descriptors) used throughout Symphony. Therefore you have the capability to constrain property values by type.
 
 Edit the line where you add the "id" property to specify a `PropertyType` that constrains the value to a double.
 

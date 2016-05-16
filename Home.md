@@ -15,6 +15,9 @@ Create acquisition routines
 ### [Entity Descriptions](Entity-Descriptions)  
 Define the metadata and structure of experiments
 
+### [Property Descriptors](Property-Descriptors)
+Constrain property values
+
 ### [Modules](Modules)  
 Extend Symphony with custom GUIs
 
