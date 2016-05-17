@@ -21,7 +21,7 @@ classdef Demo < symphonyui.core.persistent.descriptions.SourceDescription
 end
 ```
 
-## Step 2: Constrain property values
+### Step 2: Constrain property values
 Edit the line where you add the "id" property to specify a `PropertyType` that constrains the value to a double.
 
 ```matlab

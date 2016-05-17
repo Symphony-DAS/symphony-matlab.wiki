@@ -55,7 +55,7 @@ end
 
 You now have an empty `SourceDescription`.
 
-## Step 2: Add properties
+### Step 2: Add properties
 The metadata of an `EntityDescription` is described by properties.
 
 Add a property named "id" with an initial value of "" to the description by adding a line calling the `addProperty()` method.

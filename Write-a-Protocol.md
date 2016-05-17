@@ -4,7 +4,7 @@ This tutorial shows how to write a `Protocol`.
 - [Step 2: Add properties](#step-2-add-properties)
 - [Step 3: Override prepareEpoch](#step-3-override-prepareepoch)
 - [Step 4: Override shouldContinuePreparingEpochs](#step-4-override-shouldcontinuepreparingepochs)
-- [Step 5: Override shouldContinueRun](#step-5-override-shouldContinueRun)
+- [Step 5: Override shouldContinueRun](#step-5-override-shouldcontinuerun)
 
 ### Step 1: Create a class
 A `Protocol` is simply a MATLAB class that [subclasses](http://www.mathworks.com/help/matlab/matlab_oop/creating-subclasses--syntax-and-techniques.html) from `symphonyui.core.Protocol`.

@@ -2,11 +2,11 @@ You can enforce hierarchical rules for your experiment entities by defining allo
 
 This tutorial shows how to add allowable parents to an `EntityDescription`.
 
-- [Step 1: Create two source descriptions](#step-1-create-two-source-description)
+- [Step 1: Create two source descriptions](#step-1-create-two-source-descriptions)
 - [Step 2: Add allowable parents](#step-2-add-allowable-parents)
 
 ### Step 1: Create two source descriptions
-[Create](Write-an-Entity-Description) two source descriptions called "Subject" and "Cell" so you have something to work with.
+[Create two source descriptions](Write-an-Entity-Description) called "Subject" and "Cell" so you have something to work with.
 
 ```matlab
 classdef Subject < symphonyui.core.persistent.descriptions.SourceDescription
