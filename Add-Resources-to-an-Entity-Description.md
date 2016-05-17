@@ -14,10 +14,8 @@ classdef Demo < symphonyui.core.persistent.descriptions.SourceDescription
     methods
 
         function obj = Demo()
-            obj.addProperty('id', 0, ...
-                'type', symphonyui.core.PropertyType('denserealdouble', 'scalar'));
-            obj.addProperty('sex', '', ...
-                'type', symphonyui.core.PropertyType('char', 'row', {'', 'male', 'female', 'hermaphrodite'}));
+            obj.addProperty('id', '');
+            obj.addProperty('sex', '');
         end
 
     end
@@ -50,10 +48,8 @@ classdef Demo < symphonyui.core.persistent.descriptions.SourceDescription
     methods
 
         function obj = Demo()
-            obj.addProperty('id', 0, ...
-                'type', symphonyui.core.PropertyType('denserealdouble', 'scalar'));
-            obj.addProperty('sex', '', ...
-                'type', symphonyui.core.PropertyType('char', 'row', {'', 'male', 'female', 'hermaphrodite'}));
+            obj.addProperty('id', '');
+            obj.addProperty('sex', '');
 
             table = [ ...
                 321, 0.00;

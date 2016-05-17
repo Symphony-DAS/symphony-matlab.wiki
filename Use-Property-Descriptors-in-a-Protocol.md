@@ -2,7 +2,7 @@ Protocols automatically generate a `PropertyDescriptor` for all properties based
 
 Property attributes may not be sufficient, however, to fully describe a property's type. In that case, you need to explicitly define the type of the `PropertyDescriptor`.
 
-This tutorial shows how to explicitly define type of a property's `PropertyDescriptor` within a protocol.
+This tutorial shows how to explicitly define the type of a property's `PropertyDescriptor` within a protocol.
 
 - [Step 1: Open or create a protocol](#step-1-open-or-create-a-protocol)
 - [Step 2: Add type properties](#step-2-add-type-properties)
