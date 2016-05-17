@@ -99,12 +99,12 @@ You now have a `Protocol` with user-configurable properties.
 ### Step 3: Override prepareEpoch
 The behavior of a protocol is defined by [overriding methods](http://www.mathworks.com/help/matlab/matlab_oop/modifying-superclass-methods-and-properties.html) of the `symphonyui.core.Protocol` superclass. The methods include (not a complete list):
 
-- `prepareRun(obj)` - Override to do setup before any epochs have been run.
-- `prepareEpoch(obj, epoch)` - Override to add stimuli and responses to each new epoch.
-- `completeEpoch(obj, epoch)` - Override to perform post-epoch clean up, analysis, etc.
-- `shouldContinuePreparingEpochs(obj)` - Override to indicate if more epochs should be prepared.
-- `shouldContinueRun(obj)` - Override to indicate if the protocol should continue running.
-- `completeRun(obj)` - Override to perform any clean up, post-analysis, etc. after all epochs have been run.
+- `prepareRun(obj)` - Override to perform actions before the start of the first epoch.
+- `prepareEpoch(obj, epoch)` - Override to perform actions before each epoch is added to the epoch queue.
+- `completeEpoch(obj, epoch)` - Override to perform actions after each epoch is completed.
+- `shouldContinuePreparingEpochs(obj)` - Override to return true/false to indicate if this protocol should continue preparing epochs.
+- `shouldContinueRun(obj)` - Override to return true/false to indicate if this protocol should continue run.
+- `completeRun(obj)` - Override to perform actions after the last epoch has completed.
 
 Override the `prepareEpoch()` method in the "Demo" protocol so you can add a stimulus and response to each epoch.
 
