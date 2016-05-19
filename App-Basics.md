@@ -1,4 +1,8 @@
-When you start Symphony, you are prompted to initialize a rig.
+To launch Symphony click on its icon in the MATLAB Apps tab.
+
+![launch](images/app-basics/launch.png)
+
+When Symphony starts you are prompted to initialize a rig.
 
 ![initialize rig](images/app-basics/initialize-rig.png)
 
