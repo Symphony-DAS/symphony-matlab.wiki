@@ -5,7 +5,7 @@ Symphony is a MATLAB based data acquisition system for electrophysiologists. It 
 ### Key Features
 - Protocol-driven acquisition with support for online analysis and gap-free recording
 - Built-in data manager to browse, view, and annotate data during experiments
-- Flexible metadata definition and collection system
+- Flexible data model supports a wide variety of organizational approaches
 - Modular and extensible architecture
 - Device-agnostic programming interface
 - Free and open source
