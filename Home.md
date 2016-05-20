@@ -13,7 +13,7 @@ Set up connected devices
 Create acquisition routines
 
 ### [Entity Descriptions](Entity-Descriptions)  
-Define the metadata and structure of experiments
+Define the structure and metadata of experiments
 
 ### [Property Descriptors](Property-Descriptors)
 Change how properties are displayed and edited
