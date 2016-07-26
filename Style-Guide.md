@@ -99,6 +99,32 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
 
 - In general, add a space after commas. Vector/cell indices and anonymous function inputs are possible exceptions.
 
+### Comments
+- Class comments should immediately follow the classdef line and be indented
+
+  ```matlab
+  classdef MyAwesomeClass
+      % The first sentence is important and should be a concise summary of the class. Now we include some more details and
+      % it starts to flow on to the next line but it's always indented.
+  ```
+
+- Function/method comments should immediately follow the function line and be indented
+
+  ```matlab
+  function didSetPersistor(obj)
+      % Override to perform actions after this protocol's persistor is set, e.g. assign property values based on
+      % experiment entities. Note that persistor may be assigned as empty is there is no persistor.
+  ```
+
+- Prefer putting property comments on the same line as the property
+
+  ```matlab
+  properties
+      One     % First public property
+      Two     % Second public property
+  end
+  ```
+
 ### Ordering
 - Group methods by task (not alphabetically or randomly)
 - Classes generally follow this block order:
