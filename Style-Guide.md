@@ -116,7 +116,7 @@ Maintaining a consistent coding conventions helps keep the Symphony codebase rea
       % experiment entities. Note that persistor may be assigned as empty is there is no persistor.
   ```
 
-- Prefer putting property comments on the same line as the property
+- Prefer putting property comments on the same line as the property and vertically aligning them with other comments in the same property block
 
   ```matlab
   properties
