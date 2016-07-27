@@ -30,3 +30,4 @@
   - [File Format](File-Format)
   - [Release Instructions](Release-Instructions)
   - [Style Guide](Style-Guide)
+  - [How to Contribute](How-to-Contribute)
